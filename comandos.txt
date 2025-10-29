@@ -1,0 +1,6 @@
+php artisan make:model <nombre_modelo> -m // Crear el modelo
+php artisan make:controller API/<modelo_controller> --api // Crear el controlador del modelo
+php artisan migrate // Migracion de la base de datos
+php artisan make:seeder <nombre_semilla.php> // Crear semilla de inserccion de datos
+php artisan db:seed --class=<nombre_semilla> // Insertar la semilla con datos a la db
+php artisan serve // Correr proyecto
